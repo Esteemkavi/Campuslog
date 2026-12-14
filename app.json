@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "CampusLog",
+    "slug": "campuslog-student-records",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#F6F8F7"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a student profile photo from your gallery.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.campuslog.studentrecords",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#167C72"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ec1e7d01-96e8-4634-9fba-01e8da4d198b"
+      }
+    },
+    "owner": "esteemkavi"
+  }
+}
